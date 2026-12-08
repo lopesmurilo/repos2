@@ -1,0 +1,6 @@
+{
+  "appId": "com.radarurbano.mvp",
+  "appName": "Radar Urbano MVP",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
